@@ -17,10 +17,10 @@ window.onload = function azar() {
 
     let carta = document.getElementById("carta");
 
-    carta.className = "card" + palo[paloaleatorio];
+    carta.className = "card " + palo[paloaleatorio];
 
     document.getElementById("numero").innerHTML = valor[valoraleatorio];
     document.getElementById("simboloArriba").innerHTML = simbolo[paloaleatorio];
-    document.getElementById("simboloArriba").innerHTML = simbolo[paloaleatorio];
+    document.getElementById("simboloAbajo").innerHTML = simbolo[paloaleatorio];
   //}
 };
